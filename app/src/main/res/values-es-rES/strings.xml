@@ -17,12 +17,12 @@
     <string name="create_character">Crear Personaje</string>
     <string name="done">Hecho</string>
     <string name="name">Nombre</string>
-    <string name="barbarian_rage_desc">Ganas los siguientes beneficios en combate:\n · Añade tu proeficiencia al daño de armas que utilicen fuerza.\n · Al principio de tu turno, gana tu fuerza como vida temporal.\n · Si llevas armadura, tienes -2 al AC.</string>
+    <string name="barbarian_rage_desc">Ganas los siguientes beneficios en combate:\n · Añade tu competencia al daño de armas que utilicen fuerza.\n · Al principio de tu turno, gana tu fuerza como vida temporal.\n · Si llevas armadura, tienes -2 al AC.</string>
     <string name="barbarian_rage_name">Furia</string>
     <string name="barbarian_hardskin_name">Piel Dura</string>
     <string name="barbarian_hardskin_desc">Puedes usar un SP para ganar resistencia al daño no mágico.</string>
     <string name="artificer_craftsman_name">Artesano</string>
-    <string name="artificer_craftsman_desc">Consigues una cantidad de proeficiencias con herramientas igual a una estadística mental a tu elección.\nCrear objetos te lleva la mitad de tiempo.</string>
+    <string name="artificer_craftsman_desc">Consigues una cantidad de competencias con herramientas igual a una estadística mental a tu elección.\nCrear objetos te lleva la mitad de tiempo.</string>
     <string name="artificer_combatsmith_name">Herrero de Combate</string>
     <string name="artificer_combatsmith_desc">Tienes una mesa móbil para ayudarte en combate. La mesa:\n · Puede ser puesta como acción.\n · Cuenta como media cobertura.\n · Usa un SP para cambiar el tipo de daño de un arma, o hasta 5 proyectiles.</string>
     <string name="monsters">Monstruos</string>
@@ -97,7 +97,7 @@
     <string name="tag_attack">Ataque</string>
     <string name="tag_movement">Movimiento</string>
     <string name="tags">Tags</string>
-    <string name="slugcat_artificer1">Tienes proeficiencia con todas las herramientas.</string>
+    <string name="slugcat_artificer1">Tienes competencia con todas las herramientas.</string>
     <string name="slugcat_slither_name">Deslizarse</string>
     <string name="slugcat_slither_desc">Arrastrase no consume movimiento extra.</string>
     <string name="slugcat_cowardice_name">Cobardía</string>
