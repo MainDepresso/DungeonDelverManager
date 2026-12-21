@@ -8,9 +8,13 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
@@ -83,5 +87,30 @@ fun ActionText(combatInteraction: CombatInteraction)
         Text("${renderString(R.string.requirements)}:", modifier = Modifier.padding(horizontal = 12.dp))
         Text(combatInteraction.requirements, modifier = Modifier.padding(horizontal = 12.dp))
         Spacer(Modifier.padding(16.dp))
+    }
+}
+
+@Composable
+fun SpellCard(spell: Spell)
+{
+    Card(elevation = CardDefaults.cardElevation(), modifier = Modifier.fillMaxWidth())
+    {
+        Column(modifier = Modifier.padding(16.dp))
+        {
+            Text(text = spell.name, style = MaterialTheme.typography.titleLarge, color = Color.White)
+            spell.uses.forEach { use ->
+                Spacer(Modifier.padding(12.dp))
+                Text(text = "T${use.tier}:", color = Color.White)
+                use.options.forEach { option ->
+                    Spacer(Modifier.padding(4.dp))
+                    Text(text = "${option.ap}AP, ${option.mp}MP:", color = Color.White)
+                    Text(option.desc)
+                }
+                use.upcast?.let { upcast ->
+                    Spacer(Modifier.padding(4.dp))
+                    Text(upcast.desc)
+                }
+            }
+        }
     }
 }

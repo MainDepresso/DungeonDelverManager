@@ -48,12 +48,6 @@ fun UILoader()
             activeUi.Ui()
         }
     }
-
-    /*
-    allUIs.forEach { ui ->
-        if (ui.id==currentID) ui.Ui()
-    }
-    */
 }
 
 val allUIs = arrayOf(
