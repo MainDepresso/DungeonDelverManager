@@ -47,6 +47,8 @@ class ClassesList : Identifier, ButtonScreen
     )
 }
 
+
+
 val classesUIs = arrayOf<Identifier>(
     ArtificerList(),
     BarbarianList(),
