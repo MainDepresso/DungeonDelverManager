@@ -10,10 +10,12 @@ import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.A
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.BarbarianList
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.BardList
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.BastionList
+import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.VesselList
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.artificerUIs
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.barbarianUIs
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.bardUIs
 import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.bastionUIs
+import com.example.dungeondelvermanager.ui.views.character.classes.mainclasses.vesselUIs
 import com.example.dungeondelvermanager.utils.ActionButton
 import com.example.dungeondelvermanager.utils.interfaces.ButtonScreen
 import com.example.dungeondelvermanager.utils.GenericButtonBox
@@ -41,6 +43,7 @@ class ClassesList : Identifier, ButtonScreen
         R.string.barbarian,
         R.string.bard,
         R.string.bastion,
+        R.string.vessel
     )
 }
 
@@ -49,4 +52,5 @@ val classesUIs = arrayOf<Identifier>(
     BarbarianList(),
     BardList(),
     BastionList(),
-) + artificerUIs + barbarianUIs + bardUIs + bastionUIs
+    VesselList(),
+) + artificerUIs + barbarianUIs + bardUIs + bastionUIs + vesselUIs

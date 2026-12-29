@@ -32,8 +32,8 @@
     <string name="species">Especies</string>
     <string name="full">Entero</string>
     <string name="half">Mitad</string>
-    <string name="curse">Maldición</string>
-    <string name="heal">Curar</string>
+    <string name="curse_spell_name">Maldición</string>
+    <string name="heal_spell_name">Curar</string>
     <string name="stone">Piedra</string>
     <string name="cancel">Cancelar</string>
     <string name="chef">Chef</string>
@@ -155,4 +155,25 @@
     <string name="reposition_name">Reposicionarse</string>
     <string name="reposition_desc">Te mueves hasta tus pies sobrantes.</string>
     <string name="weapons">Armas</string>
+    <string name="heal_spell_1_1">Cura 1d8 + tu estadística mágica a un aliado a 5 pies.</string>
+    <string name="heal_spell_1_2">Ahora tiene 60 pies de rango.</string>
+    <string name="heal_spell_1_3">Se vuelve una emanación de 30 pies centrado en ti.</string>
+    <string name="heal_spell_1_u">Añade más MP para lanzar un número equivalente de dados extra.</string>
+    <string name="heal_spell_2_1">Termina una condición afectando un sentido o veneno natural.</string>
+    <string name="heal_spell_2_2">También puedes terminar paralizado, aturdido y veneno mágico</string>
+    <string name="heal_spell_3_1">Por 1 minuto, todas las criaturas que quieras en una emanación de 30 pies centrada en ti se curan 1d6 al principio de su turno si empiezan en el aura.</string>
+    <string name="heal_spell_3_2">Es una emanación de 20 pies que puedes mover libremente con una acción 60 pies.</string>
+    <string name="protect_spell_name">Proteger</string>
+    <string name="protect_spell_1_1">Gana resistencial al daño no mágico.</string>
+    <string name="mechanic_automatons_name">Autómatas</string>
+    <string name="wrestler_strike_name">¡Pleno!</string>
+    <string name="wrestler_strike_desc">Cuando lanzas a alguien con la acción de lucha puedes causar que choque con otro enemigo, ambos caen al suelo y reciben el daño de la lucha.\nTu distancia de lanzamiento pasa a ser 5 pies por tu fuerza.</string>
+    <string name="flagellant_armorless_name">Sin Armadura</string>
+    <string name="flagellant_armorless_desc">Puedes usar tu Fuerze en vez de tu Destreza para calcular tu CA cuando no llevas armadura.</string>
+    <string name="flagellant_theonlycure_name">El Único Remedio</string>
+    <string name="flagellant_theonlycure_desc">Cuando pierdes vida, puedes terminar una condición en cualquier criatura a 60 pies.</string>
+    <string name="vessel">Portador</string>
+    <string name="vessel_manaflow_name">Flujo de Maná</string>
+    <string name="vessel_manaflow_desc">Ganas puntos de maná de forma diferente a otros conjuradores, siendo tu estadística mental más alta más:\n · De niveles 1-4, 1 punto.\n · De niveles 5-10, 2 puntos.\n · De niveles 11-16, 3 puntos.\n · De niveles 17-20, 4 puntos.\nRecuperas todos los puntos en un descanso corto.</string>
+    <string name="vessel_invocations_name">Invocaciones</string>
 </resources>

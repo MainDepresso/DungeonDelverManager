@@ -108,7 +108,7 @@ fun SpellCard(spell: Spell)
                 }
                 use.upcast?.let { upcast ->
                     Spacer(Modifier.padding(4.dp))
-                    Text(upcast.desc)
+                    Text(upcast)
                 }
             }
         }

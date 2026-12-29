@@ -37,6 +37,5 @@ sealed class CombatInteraction(
 }
 
 data class Spell(val name: String, val uses: List<SpellUse>)
-data class SpellUse(val tier: Int, val options: List<SpellUseOption>, val upcast: SpellUpcast?)
+data class SpellUse(val tier: Int, val options: List<SpellUseOption>, val upcast: String?)
 data class SpellUseOption(val ap: Int, val mp: Int, val desc: String)
-data class SpellUpcast(val desc: String)

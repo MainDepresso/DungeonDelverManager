@@ -15,6 +15,8 @@ import com.example.dungeondelvermanager.ui.views.character.classes.ClassesList
 import com.example.dungeondelvermanager.ui.views.character.classes.classesUIs
 import com.example.dungeondelvermanager.ui.views.character.skills.SkillsList
 import com.example.dungeondelvermanager.ui.views.character.skills.skillUIs
+import com.example.dungeondelvermanager.ui.views.character.spells.SpellsList
+import com.example.dungeondelvermanager.ui.views.character.spells.spellsUIs
 import com.example.dungeondelvermanager.utils.ActionButton
 import com.example.dungeondelvermanager.utils.interfaces.ButtonScreen
 import com.example.dungeondelvermanager.utils.interfaces.Identifier
@@ -44,6 +46,7 @@ class CharacterList : Identifier, ButtonScreen
         R.string.classes,
         R.string.ancestries,
         R.string.backgrounds,
+        R.string.spells,
         R.string.skills,
     )
 }
@@ -53,4 +56,5 @@ val characterUIs = arrayOf<Identifier>(
     AncestriesList(),
     BackgroundsList(),
     SkillsList(),
-) + classesUIs + ancestriesUIs + backgroundsUIs + skillUIs
+    SpellsList(),
+) + classesUIs + ancestriesUIs + backgroundsUIs + skillUIs + spellsUIs

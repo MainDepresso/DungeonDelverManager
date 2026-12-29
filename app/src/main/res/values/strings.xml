@@ -34,8 +34,8 @@
     <string name="species">Species</string>
     <string name="full">Full</string>
     <string name="half">Half</string>
-    <string name="curse">Curse</string>
-    <string name="heal">Heal</string>
+    <string name="curse_spell_name">Curse</string>
+    <string name="heal_spell_name">Heal</string>
     <string name="stone">Stone</string>
     <string name="cancel">Cancel</string>
     <string name="chef">Chef</string>
@@ -158,4 +158,27 @@
     <string name="reposition_name">Reposition</string>
     <string name="reposition_desc">You move up to your unspent feet.</string>
     <string name="weapons">Weapons</string>
+    <string name="heal_spell_1_1">Heal 1d8 + your spellcasting stat to an ally within 5 feet.</string>
+    <string name="heal_spell_1_2">The range becomes 60 feet.</string>
+    <string name="heal_spell_1_3">It becomes a 30 feet emanation centered in yourself.</string>
+    <string name="heal_spell_1_u">Add more MP to throw the same amount of extra dice.</string>
+    <string name="heal_spell_2_1">End 1 condition affecting a sense or natural poison</string>
+    <string name="heal_spell_2_2">You can also end paralyzed, stunned and magical poison.</string>
+    <string name="heal_spell_3_1">For 1 minute, all creatures you want within a 30 feet emanation centered in yourself heal 1d6 at the start of their turn if they start within the aura.</string>
+    <string name="heal_spell_3_2">It\'s a 20 feet emanation you can move as an action for 60 feet</string>
+    <string name="protect_spell_name">Protect</string>
+    <string name="protect_spell_1_1">Gain resistance against non magical damage.</string>
+    <string name="mechanic_automatons_name">Automatons</string>
+    <string name="mechanic_automatons_desc" translatable="false">They take your stats and abilities and can perform 1 action and one reaction\nThey are inmobile but you can pick them up as an action\nYou have your PB of them and every one can have up to your int of modifications\nThey have 3 + 3 times your level of hp\nAC = 10+int+PB\nEvery long rest you can change the model one of them, and the modifications of all of them\nOn a short rest you can only change the modifications of one of them\n\nBasic:\nSmall\n+2 modifications\n\nWarrior:\nMedium\nCan hold two handed objects\n\nDispenser:\nMedium\nHolds items and can be interacted as an action\n\nThrowable:\nSmall\nCan be thrown 60ft as an action\nit can only use light weapons\n\nTower:\nMedium\nCounts as half cover\n\nMagical:\nTiny\n1 mana per level\nknows 1 spell\nuse wizard spell list\n\n\nModifications:\n - It can move 15ft\n - It has an action that can only be used for (choose 1):\n    · Move (if it can)\n    · Attack\n    · Help\n - Two proficiences (repeatable)\n - +5 HP (repeatable)\n - Change it\'s size\n - Sensors:\n    · +5 to passive perception\n    · blindsight 15ft\n    · tremorsense 60ft\n - Has an action always ready\n - Beacon: 120ft cone of light\n - All that have this modification share a pool of actions and reactions\n\n\n\nSpecific modifications:\n\nMagical:\n - add int to it\'s mana\n\nWarrior:\n - combat style\n\nTower:\n - when hit it attacks back\n\nThrowable:\n - when thrown it can roll an extra 30ft on the grounds\n\nDispenser:\n - it can dispense the item up to 30ft</string>
+    <string name="wrestler_strike_name">Strike!</string>
+    <string name="wrestler_strike_desc">Whenever you throw someone with the brawl action you can cause him to bump into another enemy, they both fall prone and recieve the brawl damage.\nYour throwing distance becomes 5 feet times your Strength.</string>
+    <string name="flagellant_armorless_name">Armorless</string>
+    <string name="flagellant_armorless_desc">You can use your Strength instead of your Dexterity to calculate your AC when not wearing armor.</string>
+    <string name="flagellant_theonlycure_name">The Only Cure</string>
+    <string name="flagellant_theonlycure_desc">When you lose life, you may end a condition in any creature within 60 feet.</string>
+    <string name="vessel">Vessel</string>
+    <string name="vessel_manaflow_name">Mana Flow</string>
+    <string name="vessel_manaflow_desc">You gain mana points differently from other casters, it being your highest mental stat plus:\n · From levels 1-4, 1 point.\n · From levels 5-10, 2 points.\n · From levels 11-16, 3 points.\n · From levels 17-20, 4 points.\nYou regain all spended points on a short rest.</string>
+    <string name="vessel_invocations_name">Invocations</string>
+    <string name="vessel_invocations_desc" translatable="false">You know an amount of spells equal to your highest mental stat.\nYou can choose a number of invocations equal to your proficiency bonus.\n · You use 13 instead of 10 when calculating your unarmored AC.\n · Learn another spell.\n · Darkvision 60 feet.\n · Speak with animals.\n · 2 proficiences.\n · Ask your god for advice.\n · Gain an amount of temporary hit points at the beginning of your turn equal to your highest mental stat.</string>
 </resources>

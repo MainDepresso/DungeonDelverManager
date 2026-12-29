@@ -1,18 +1,37 @@
 package com.example.dungeondelvermanager.ui.views.character.classes.subclasses.artificer.subclasses
 
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import com.example.dungeondelvermanager.R
+import com.example.dungeondelvermanager.utils.CharacterData
+import com.example.dungeondelvermanager.utils.CharacterTrait
 import com.example.dungeondelvermanager.utils.Header
 import com.example.dungeondelvermanager.utils.interfaces.Identifier
+import com.example.dungeondelvermanager.utils.interfaces.TraitScreen
 import com.example.dungeondelvermanager.utils.renderString
 
-class MechanicList : Identifier {
+class MechanicList : Identifier, TraitScreen {
 
     override val id: String
         get() = renderString(R.string.mechanic)
 
     @Composable
     override fun Ui() {
-        Header(id)
+        Column(
+            Modifier.fillMaxWidth()
+        ) {
+            Header(id)
+            traitList.forEach { trait ->
+                CharacterTrait(trait)
+            }
+        }
+
     }
+
+    override val traitList: List<CharacterData>
+        get() = listOf(
+            CharacterData(renderString(R.string.mechanic_automatons_name), renderString(R.string.mechanic_automatons_desc), 3)
+        )
 }
