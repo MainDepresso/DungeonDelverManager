@@ -36,7 +36,7 @@
     <string name="half">Half</string>
     <string name="curse_spell_name">Curse</string>
     <string name="heal_spell_name">Heal</string>
-    <string name="stone">Stone</string>
+    <string name="stone_spell_name">Stone</string>
     <string name="cancel">Cancel</string>
     <string name="chef">Chef</string>
     <string name="flagellant">Flagellant</string>
@@ -181,4 +181,14 @@
     <string name="vessel_manaflow_desc">You gain mana points differently from other casters, it being your highest mental stat plus:\n · From levels 1-4, 1 point.\n · From levels 5-10, 2 points.\n · From levels 11-16, 3 points.\n · From levels 17-20, 4 points.\nYou regain all spended points on a short rest.</string>
     <string name="vessel_invocations_name">Invocations</string>
     <string name="vessel_invocations_desc" translatable="false">You know an amount of spells equal to your highest mental stat.\nYou can choose a number of invocations equal to your proficiency bonus.\n · You use 13 instead of 10 when calculating your unarmored AC.\n · Learn another spell.\n · Darkvision 60 feet.\n · Speak with animals.\n · 2 proficiences.\n · Ask your god for advice.\n · Gain an amount of temporary hit points at the beginning of your turn equal to your highest mental stat.</string>
+    <string name="stone_spell_1_1">You may make items from the ground resembling vague shapes or small tools. They can\'t be used in combat.</string>
+    <string name="stone_spell_2_1">You make difficult terrain in up to three squares within 60 feet of you.</string>
+    <string name="stone_spell_2_2">It does 1d4 damage and they do a save to not fall prone.</string>
+    <string name="stone_spell_2_3">It does 4d4 plus your spell stat.</string>
+    <string name="stone_spell_2_u">Add mana to select two additional squares per point.</string>
+    <string name="stone_spell_3_1">A square within 30 feet of you has half cover.</string>
+    <string name="stone_spell_3_2">It\'s full cover.</string>
+    <string name="stone_spell_3_3">It\'s a dome. Adjacent squares fuse into one dome, if you are willing.</string>
+    <string name="stone_spell_3_u">Add a square per mana point.</string>
+    <string name="upcast_text">Add mana:</string>
 </resources>

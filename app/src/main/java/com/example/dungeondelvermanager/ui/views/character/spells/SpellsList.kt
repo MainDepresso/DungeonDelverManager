@@ -6,6 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.example.dungeondelvermanager.R
+import com.example.dungeondelvermanager.ui.views.character.spells.elemental.StoneSpell
 import com.example.dungeondelvermanager.ui.views.character.spells.support.HealSpellList
 import com.example.dungeondelvermanager.utils.ActionButton
 import com.example.dungeondelvermanager.utils.GenericButtonBox
@@ -31,9 +32,11 @@ class SpellsList : Identifier, ButtonScreen {
     override val buttonList: List<Int>
         get() = listOf(
             R.string.heal_spell_name,
+            R.string.stone_spell_name,
         )
 }
 
 val spellsUIs = arrayOf<Identifier>(
     HealSpellList(),
+    StoneSpell(),
 )

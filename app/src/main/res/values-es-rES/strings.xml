@@ -34,7 +34,7 @@
     <string name="half">Mitad</string>
     <string name="curse_spell_name">Maldición</string>
     <string name="heal_spell_name">Curar</string>
-    <string name="stone">Piedra</string>
+    <string name="stone_spell_name">Piedra</string>
     <string name="cancel">Cancelar</string>
     <string name="chef">Chef</string>
     <string name="flagellant">Flagelante</string>
@@ -176,4 +176,14 @@
     <string name="vessel_manaflow_name">Flujo de Maná</string>
     <string name="vessel_manaflow_desc">Ganas puntos de maná de forma diferente a otros conjuradores, siendo tu estadística mental más alta más:\n · De niveles 1-4, 1 punto.\n · De niveles 5-10, 2 puntos.\n · De niveles 11-16, 3 puntos.\n · De niveles 17-20, 4 puntos.\nRecuperas todos los puntos en un descanso corto.</string>
     <string name="vessel_invocations_name">Invocaciones</string>
+    <string name="stone_spell_1_1">Puedes hacer objetos del suelo con formas poco refinadas o herramientas pequeñas. No tienen uso en combate.</string>
+    <string name="stone_spell_2_1">Haces terreno difícil en hasta 3 casillas a 60 pies de ti.</string>
+    <string name="stone_spell_2_2">Hace 1d4 de daño y hacen una tirada de salvación para no caer al suelo.</string>
+    <string name="stone_spell_2_3">Hace 4d4 más tu estadística de hechizos.</string>
+    <string name="stone_spell_2_u">Añade maná para seleccionar dos casillas más por cada punto.</string>
+    <string name="stone_spell_3_1">Una casilla a 30 pies de ti tiene cobertura media.</string>
+    <string name="stone_spell_3_2">Es cobertura total.</string>
+    <string name="stone_spell_3_3">Es una cúpula. Casillas adjacentes se fusionan en una cúpula, solo si lo permites.</string>
+    <string name="stone_spell_3_u">Añade una casilla por punto de maná.</string>
+    <string name="upcast_text">Añadir maná:</string>
 </resources>
